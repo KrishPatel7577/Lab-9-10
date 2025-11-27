@@ -1,0 +1,20 @@
+{
+  "name": "lab-9-10",
+  "version": "1.0.0",
+  "description": "this are lab 9 and 10",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KrishPatel7577"
+  },
+  "license": "ISC",
+  "author": "Krish Patel",
+  "type": "git",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass --no-source-map scss:css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.94.2"
+  }
+}
